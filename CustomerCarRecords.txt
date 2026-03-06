@@ -1,0 +1,8 @@
+-----------------------------------------
+Customer Name : muskaan
+Phone Number  : 0123
+Car Number    : 1234
+Monthly Cost  : Rs 25100
+Annual Fuel   : Rs 5e+006
+Total Annual  : Rs 1.02912e+007
+-----------------------------------------
